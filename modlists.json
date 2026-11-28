@@ -25,20 +25,20 @@
       "$type": "Links, Wabbajack.Lib",
       "image": "https://raw.githubusercontent.com/kimutkirby/Skyrim-KIRBYKINGS-NSFW-Edition/refs/heads/main/Kirbykings%20NSFW%203.0.5%20WEBP.webp",
       "readme": "https://github.com/kimutkirby/Skyrim-KIRBYKINGS-NSFW-Edition/blob/main/README.md",
-      "download": "https://authored-files.wabbajack.org/Kirbykings%20Modlist%20NSFW%20Edition.wabbajack_4894757e-c128-4caa-a204-9b061e5b5e19",
+      "download": "https://authored-files.wabbajack.org/Kirbykings%20Modlist%20NSFW%20Edition.wabbajack_0608ba87-d491-4d9c-aac5-fa4b5b01caa6",
       "machineURL": "SkyrimKIRBYKINGSNSFWEditionModlist",
       "discordURL": "https://discord.com/invite/4N4rWBFVKP"
     },
     "download_metadata": {
       "$type": "DownloadMetadata, Wabbajack.Lib",
-      "Hash": "NCoNTtw5ovE=",
-      "Size": 758647507,
-      "NumberOfArchives": 2810,
-      "SizeOfArchives": 261828786150,
-      "NumberOfInstalledFiles": 577921,
-      "SizeOfInstalledFiles": 441895467414
+      "Hash": "bOD+xCerAso=",
+      "Size": 758003764,
+      "NumberOfArchives": 2808,
+      "SizeOfArchives": 263014337078,
+      "NumberOfInstalledFiles": 575114,
+      "SizeOfInstalledFiles": 444083138059
     },
-    "version": "3.1.4"
+    "version": "3.1.5"
   },
   {
     "$type": "ModListMetadata, Wabbajack.Lib",
