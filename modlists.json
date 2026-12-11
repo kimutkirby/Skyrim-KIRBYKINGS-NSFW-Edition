@@ -63,20 +63,20 @@
       "$type": "Links, Wabbajack.Lib",
       "image": "https://raw.githubusercontent.com/kimutkirby/Kirbykings-Modlist/refs/heads/main/Kirbykings%202.6.7%20WEBP.webp",
       "readme": "https://github.com/kimutkirby/Kirbykings-Modlist/blob/main/README.md",
-      "download": "https://authored-files.wabbajack.org/Kirbykings%20Modlist.wabbajack_b3a178c8-4500-4fe7-b520-6dff18194f75",
+      "download": "https://authored-files.wabbajack.org/Kirbykings%20Modlist.wabbajack_6afa2353-1fef-4b9d-9b02-4e41fba4bbd4",
       "machineURL": "KirbykingsModlist",
       "discordURL": "https://discord.com/invite/4N4rWBFVKP"
     },
     "download_metadata": {
       "$type": "DownloadMetadata, Wabbajack.Lib",
-      "Hash": "vIPQ5n4Hsbs=",
-      "Size": 761656605,
-      "NumberOfArchives": 2756,
-      "SizeOfArchives": 262080275271,
-      "NumberOfInstalledFiles": 463857,
-      "SizeOfInstalledFiles": 440008586919
+      "Hash": "33rFbj08hjQ=",
+      "Size": 1050651503,
+      "NumberOfArchives": 2762,
+      "SizeOfArchives": 247632804131,
+      "NumberOfInstalledFiles": 463357,
+      "SizeOfInstalledFiles": 418164278080
     },
-    "version": "2.7.4"
+    "version": "2.7.5"
   },
   {
     "$type": "ModListMetadata, Wabbajack.Lib",
