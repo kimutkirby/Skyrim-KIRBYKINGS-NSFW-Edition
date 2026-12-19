@@ -6,10 +6,7 @@
 
 ## 🌟LINKS
 - Nexus: https://www.nexusmods.com/profile/Kimutkirby
-- Discord Server: https://discord.com/invite/4N4rWBFVKP
-- Load Order Library: https://loadorderlibrary.com/lists/kirbykings-modlist-nsfw-edition-2
-- YouTube: https://youtube.com/@Kimuts
-- Support me on Patreon: https://www.patreon.com/11775487/join
+- Patreon: https://www.patreon.com/11775487/join
 - Buy Me A Coffe: https://www.buymeacoffee.com/Kimutkirby
 
 ## 🌟Requirements
