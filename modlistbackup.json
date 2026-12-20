@@ -1,0 +1,121 @@
+
+[
+  {
+    "$type": "ModListMetadata, Wabbajack.Lib",
+    "title": "Kirbykings Modlist NSFW Edition",
+    "description": "The Ultimate Next-Gen Skyrim experience is here. Blending breathtaking photorealistic graphics with deep, uncompromised adult immersion, this overhaul redefines what Tamriel can be.",
+    "author": "Kimutkirby",
+    "maintainers": [
+      "github/kimut-kirby"
+    ],
+    "game": "skyrimspecialedition",
+    "tags": [
+      "NSFW",
+      "Steam",
+      "Anniversary Edition",
+      "MCO",
+      "Adult",
+      "Ostim",
+      "Total Overhaul"
+    ],
+    "nsfw": true,
+    "image_contains_title": false,
+    "force_down": false,
+    "links": {
+      "$type": "Links, Wabbajack.Lib",
+      "image": "https://raw.githubusercontent.com/kimutkirby/Skyrim-KIRBYKINGS-NSFW-Edition/refs/heads/main/kirbykings%20Modlist%20NSFW%20Edition%20WEBP%201.webp",
+      "readme": "https://github.com/kimutkirby/Skyrim-KIRBYKINGS-NSFW-Edition/blob/main/README.md",
+      "download": "https://authored-files.wabbajack.org/Kirbykings%20Modlist%20NSFW%20Edition.wabbajack_aec5dfb9-aaf1-4d51-9267-3b00b5c1e1ca",
+      "machineURL": "SkyrimKIRBYKINGSNSFWEditionModlist",
+      "discordURL": "https://discord.com/invite/4N4rWBFVKP"
+    },
+    "download_metadata": {
+      "$type": "DownloadMetadata, Wabbajack.Lib",
+      "Hash": "YUqtJjkRAxA=",
+      "Size": 1797043756,
+      "NumberOfArchives": 2841,
+      "SizeOfArchives": 245916030886,
+      "NumberOfInstalledFiles": 654808,
+      "SizeOfInstalledFiles": 425701693543
+    },
+    "version": "3.1.8"
+  },
+  {
+    "$type": "ModListMetadata, Wabbajack.Lib",
+    "title": "Kirbykings Modlist",
+    "description": "The Next Generation of Skyrim Evolution Powered by Community Shaders. Experience Skyrim through a new lens by leveraging Advanced Complex Materials and PBR. Transform every surface into a masterpiece of light and shadow.",
+    "author": "Kimutkirby",
+    "maintainers": [
+      "github/kimut-kirby"
+    ],
+    "game": "skyrimspecialedition",
+    "tags": [
+      "SFW",
+      "Steam",
+      "Anniversary Edition",
+      "MCO",
+      "Total Overhaul"
+    ],
+    "nsfw": false,
+    "image_contains_title": false,
+    "force_down": false,
+    "links": {
+      "$type": "Links, Wabbajack.Lib",
+      "image": "https://raw.githubusercontent.com/kimutkirby/Kirbykings-Modlist/refs/heads/main/kirbykings%20Modlist%20WEBP%201.webp",
+      "readme": "https://github.com/kimutkirby/Kirbykings-Modlist/blob/main/README.md",
+      "download": "https://authored-files.wabbajack.org/Kirbykings%20Modlist.wabbajack_6afa2353-1fef-4b9d-9b02-4e41fba4bbd4",
+      "machineURL": "KirbykingsModlist",
+      "discordURL": "https://discord.com/invite/4N4rWBFVKP"
+    },
+    "download_metadata": {
+      "$type": "DownloadMetadata, Wabbajack.Lib",
+      "Hash": "33rFbj08hjQ=",
+      "Size": 1050651503,
+      "NumberOfArchives": 2762,
+      "SizeOfArchives": 247632804131,
+      "NumberOfInstalledFiles": 463357,
+      "SizeOfInstalledFiles": 418164278080
+    },
+    "version": "2.7.5"
+  },
+  {
+    "$type": "ModListMetadata, Wabbajack.Lib",
+    "title": "Kirbylite Modlist",
+    "description": "Kirbylite is a lightweight modlist for Skyrim Special Edition built as an “entry level modern Skyrim” focused on stability, performance, and a vanilla plus feel, powered by MCO combat and Community Shaders. It delivers smooth, animation driven combat, a subtle yet modern visual overhaul, and keeps vanilla perks and UI.",
+    "author": "Kimutkirby",
+    "maintainers": [
+      "github/kimut-kirby"
+    ],
+    "game": "skyrimspecialedition",
+    "tags": [
+      "SFW",
+      "Vanilla Plus",
+      "Anniversary Edition",
+      "Lightweight",
+      "MCO",
+      "Steam",
+      "Total Overhaul"
+    ],
+    "nsfw": false,
+    "image_contains_title": false,
+    "force_down": false,
+    "links": {
+      "$type": "Links, Wabbajack.Lib",
+      "image": "https://raw.githubusercontent.com/kimutkirby/Kirbylite-Modlist/refs/heads/main/Kirbylite%20Tumbnail%20WEBP2.webp",
+      "readme": "https://github.com/kimutkirby/Kirbylite-Modlist/blob/main/README.md",
+      "download": "https://authored-files.wabbajack.org/Kirbylite%20Modlist.wabbajack_9761d052-07d7-4085-b1b1-a935a702a103",
+      "machineURL": "KirbyliteModlist",
+      "discordURL": "https://discord.com/invite/4N4rWBFVKP"
+    },
+    "download_metadata": {
+      "$type": "DownloadMetadata, Wabbajack.Lib",
+      "Hash": "fQm2NeVEZ20=",
+      "Size": 6073970549,
+      "NumberOfArchives": 1769,
+      "SizeOfArchives": 195881217660,
+      "NumberOfInstalledFiles": 213880,
+      "SizeOfInstalledFiles": 254323728662
+    },
+    "version": "1.0.3"
+  }
+]
