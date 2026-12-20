@@ -117,5 +117,46 @@
       "SizeOfInstalledFiles": 254323728662
     },
     "version": "1.0.3"
+  },
+  {
+    "$type": "ModListMetadata, Wabbajack.Lib",
+    "title": "Kirbymadness Modlist",
+    "description": "Enter a Brutal, Unforgiving World of Dark Fantasy and Desire.",
+    "author": "Kimutkirby",
+    "maintainers": [
+      "github/kimut-kirby"
+    ],
+    "game": "skyrimspecialedition",
+    "tags": [
+      "NSFW",
+      "Steam",
+      "Anniversary Edition",
+      "MCO",
+      "Requiem",
+      "Adult",
+      "Ostim",
+      "Total Overhaul"
+    ],
+    "nsfw": true,
+    "image_contains_title": false,
+    "force_down": false,
+    "links": {
+      "$type": "Links, Wabbajack.Lib",
+      "image": "https://raw.githubusercontent.com/kimutkirby/Kirbymadness-Modlist/refs/heads/main/2%20Kirbymadness%20WEBP.webp",
+      "readme": "https://github.com/kimutkirby/Kirbymadness-Modlist/blob/main/README.md",
+      "download": "https://authored-files.wabbajack.org/Kirbymadness%20Modlist.wabbajack_030f0984-ca5f-469c-b142-101e4fd691fe",
+      "machineURL": "KirbymadnessModlist",
+      "discordURL": "https://discord.com/invite/4N4rWBFVKP"
+    },
+    "download_metadata": {
+      "$type": "DownloadMetadata, Wabbajack.Lib",
+      "Hash": "HOg7oOCZL6k=",
+      "Size": 989286058,
+      "NumberOfArchives": 2646,
+      "SizeOfArchives": 248702446625,
+      "NumberOfInstalledFiles": 549875,
+      "SizeOfInstalledFiles": 393861053374
+    },
+    "version": "1.0.0"
   }
 ]
