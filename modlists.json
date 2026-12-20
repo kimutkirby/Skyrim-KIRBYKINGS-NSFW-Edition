@@ -1,5 +1,45 @@
-
 [
+  {
+    "$type": "ModListMetadata, Wabbajack.Lib",
+    "title": "Kirbymadness Modlist",
+    "description": "Enter a Brutal, Unforgiving World of Dark Fantasy and Desire.",
+    "author": "Kimutkirby",
+    "maintainers": [
+      "github/kimut-kirby"
+    ],
+    "game": "skyrimspecialedition",
+    "tags": [
+      "NSFW",
+      "Steam",
+      "Anniversary Edition",
+      "MCO",
+      "Requiem",
+      "Adult",
+      "Ostim",
+      "Total Overhaul"
+    ],
+    "nsfw": true,
+    "image_contains_title": false,
+    "force_down": false,
+    "links": {
+      "$type": "Links, Wabbajack.Lib",
+      "image": "https://githubusercontent.com",
+      "readme": "https://github.com",
+      "download": "https://wabbajack.org",
+      "machineURL": "KirbymadnessModlist",
+      "discordURL": "https://discord.com/invite/4N4rWBFVKP"
+    },
+    "download_metadata": {
+      "$type": "DownloadMetadata, Wabbajack.Lib",
+      "Hash": "HOg7oOCZL6k=",
+      "Size": 989286058,
+      "NumberOfArchives": 2646,
+      "SizeOfArchives": 248702446625,
+      "NumberOfInstalledFiles": 549875,
+      "SizeOfInstalledFiles": 393861053374
+    },
+    "version": "1.0.0"
+  },
   {
     "$type": "ModListMetadata, Wabbajack.Lib",
     "title": "Kirbykings Modlist NSFW Edition",
