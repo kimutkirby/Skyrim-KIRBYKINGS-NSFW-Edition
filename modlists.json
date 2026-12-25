@@ -144,19 +144,19 @@
       "$type": "Links, Wabbajack.Lib",
       "image": "https://raw.githubusercontent.com/kimutkirby/Kirbymadness-Modlist/refs/heads/main/2%20Kirbymadness%20WEBP.webp",
       "readme": "https://github.com/kimutkirby/Kirbymadness-Modlist/blob/main/README.md",
-      "download": "https://authored-files.wabbajack.org/Kirbymadness%20Modlist.wabbajack_aa40f7e9-9027-422a-b1a2-dfe5c2240e89",
+      "download": "https://authored-files.wabbajack.org/Kirbymadness%20Modlist.wabbajack_214efe57-7aac-4f46-9f46-84cf55cfd649",
       "machineURL": "KirbymadnessModlist",
       "discordURL": "https://discord.com/invite/4N4rWBFVKP"
     },
     "download_metadata": {
       "$type": "DownloadMetadata, Wabbajack.Lib",
-      "Hash": "SoqAERlmoNg=",
-      "Size": 991833090,
-      "NumberOfArchives": 2622,
-      "SizeOfArchives": 246035249056,
-      "NumberOfInstalledFiles": 550756,
-      "SizeOfInstalledFiles": 391747774094
+      "Hash": "bdxaKpDf4d8=",
+      "Size": 867053492,
+      "NumberOfArchives": 2628,
+      "SizeOfArchives": 229882986462,
+      "NumberOfInstalledFiles": 544475,
+      "SizeOfInstalledFiles": 373585891401
     },
-    "version": "1.0.1"
+    "version": "1.0.2"
   }
 ]
